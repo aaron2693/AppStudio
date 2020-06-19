@@ -20,11 +20,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ceeb5c33-1154-43f0-82e9-d7a71e2ab3f5" name="Default Changelist" comment="Nav Bar included">
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/css/materialize.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/css/materialize.min.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/js/materialize.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/js/materialize.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/css/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/js/init.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/js/jquery-3.1.1.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/materialize.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/materialize.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/materialize.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/materialize.min.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/materialize.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/materialize.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/materialize.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/materialize.min.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,6 +59,8 @@
   </component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/css" />
+      <recent name="$PROJECT_DIR$/js" />
       <recent name="$PROJECT_DIR$" />
     </key>
   </component>
@@ -81,7 +87,8 @@
       <updated>1592539980968</updated>
       <workItem from="1592539984052" duration="1643000" />
       <workItem from="1592541710867" duration="240000" />
-      <workItem from="1592541974522" duration="483000" />
+      <workItem from="1592541974522" duration="553000" />
+      <workItem from="1592542819565" duration="1352000" />
     </task>
     <task id="LOCAL-00001" summary="Materialize included.">
       <created>1592540623295</created>
@@ -97,7 +104,14 @@
       <option name="project" value="LOCAL" />
       <updated>1592541571642</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Nav Bar included">
+      <created>1592542584157</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1592542584157</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -121,9 +135,9 @@
     <option name="LAST_COMMIT_MESSAGE" value="Nav Bar included" />
   </component>
   <component name="WindowStateProjectService">
-    <state x="496" y="271" key="Vcs.Push.Dialog.v2" timestamp="1592541574172">
+    <state x="496" y="271" key="Vcs.Push.Dialog.v2" timestamp="1592542586552">
       <screen x="0" y="23" width="1792" height="1017" />
     </state>
-    <state x="496" y="271" key="Vcs.Push.Dialog.v2/0.23.1792.1017@0.23.1792.1017" timestamp="1592541574172" />
+    <state x="496" y="271" key="Vcs.Push.Dialog.v2/0.23.1792.1017@0.23.1792.1017" timestamp="1592542586552" />
   </component>
 </project>
